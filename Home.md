@@ -173,4 +173,159 @@ Information currently Unavailable
 
 ## 5.4 Quality Rules
 
+| XXX   | 61001: Architecture - Multi-Layers and Data Access   |
+| ------------- | ----------------- |  
+| 6000100   | Natural: Avoid Natural View in Program directly referencing Adabas File   |
+| 6000102   | Natural: Avoid Programs using a MAP while access Adabas via a Natural View   |
+| 6000104   | Natural: Avoid Nested Programs using a MAP while access Adabas via a Natural View   |
 
+| XXX   | 61013: Architecture - Object-level Dependencies   |
+| ------------- | ----------------- |  
+| 6000120   | Natural: Avoid Programs with a high Fan-out   |
+| 6000122   | Natural: Avoid Programs with a high Fan-in   |
+| 6000124   | Natural: Avoid Nested Programs with a high Fan-out   |
+| 6000126   | Natural: Avoid Nested Programs with a high Fan-in   |
+| 6000128   | Natural: Avoid Nested Programs referring to a Parameter Data Area not in the same application based on naming convention   |
+| 6000130   | Natural: Avoid Nested Programs referring to a Parameter Data Area not using the PARAMETER USING statement   | 6000132   | Natural: Avoid Nested Programs referring to a Local Data Area not in the same application based on naming convention   |
+
+| XXX   | 61009: Complexity - Algorithmic and Control Structure Complexity   |
+| ------------- | ----------------- |  
+| 6000180   | Natural: Avoid Programs with High Cyclomatic Complexity   |
+| 6000182   | Natural: Avoid Nested Programs with High Cyclomatic Complexity   |
+| 6000184   | Natural: Avoid Batch Programs with High Cyclomatic Complexity   |
+| 6000190   | Natural: Avoid Programs using Parameter Data Areas with too many parameters   |
+| 6000192   | Natural: Avoid Nested Programs using Parameter Data Areas with too many parameters   |
+
+| XXX   | 61027: Dead code (static)   |
+| ------------- | ----------------- |  
+| 6000320   | Natural: Avoid unreferenced Programs   |
+| 6000322   | Natural: Avoid unreferenced Nested Programs   |
+| 6000324   | Natural: Avoid unreferenced Local Data Areas   |
+| 6000326   | Natural: Avoid unreferenced Parameter Data Areas   |
+| 6000328   | Natural: Avoid unreferenced Global Data Areas   |
+| 6000330   | Natural: Avoid unreferenced Maps   |
+| 6000332   | Natural: Avoid unreferenced Helper Routines   |
+| 6000334   | Natural: Avoid unreferenced Copybooks   |
+| 6000336   | Natural: Avoid unreferenced Natural Views   |
+| 6000338   | Natural: Avoid unreferenced Adabas Views   |
+| 6000340   | Natural: Avoid unreferenced Adabas Files   |
+| 6000342   | Natural: Avoid unreferenced Batch Programs   |
+| 6000344   | Natural: Avoid Programs with unreferenced Subroutines   |
+| 6000346   | Natural: Avoid Nested Programs with unreferenced Subroutines   |
+
+| XXX   | 61017: Documentation - Naming Convention Conformity   |
+| ------------- | ----------------- | 
+| 6000360   | Natural: Program name must be XXXPSSSS and no longer than 8 characters   |
+| 6000362   | Natural: Nested Program name must be XXXNSSSS and no longer than 8 characters   |
+| 6000364   | Natural: Copy code name must be XXXCSSSS and no longer than 8 characters   |
+| 6000366   | Natural: Global Data Area name must be XXXGSSSS and no longer than 8 characters   |
+| 6000368   | Natural: Local Data Area name must be XXXLSSSS and no longer than 8 characters   |
+| 6000370   | Natural: Parameter Data Area name must be XXXASSSS and no longer than 8 characters   |
+| 6000372   | Natural: Batch Program name must be XXXBSSSS and no longer than 8 characters   |
+| 6000374   | Natural: Map name must be XXXMSSSS and no longer than 8 characters   |
+| 6000376   | Natural: External Subroutine name must be XXXSSSSS and no longer than 8 characters   |
+| 6000378   | Natural: Helper Routine name must be XXXHSSSS and no longer than 8 characters   |
+
+| XXX   | 61006: Documentation - Style Conformity   |
+| ------------- | ----------------- | 
+| 6000460   | Natural: Avoid code lines longer than 80 characters in Programs   |
+| 6000462   | Natural: Avoid code lines longer than 80 characters in Nested Programs   |
+| 6000464   | Natural: Avoid code lines longer than 80 characters in Batch Programs   |
+
+|    | 61028: Documentation - Volume of Comments   |
+| ------------- | ----------------- | 
+| 6000510   | Natural: Avoid undocumented Programs   |
+| 6000512   | Natural: Avoid Programs with a low comment/code ratio   |
+| 6000514   | Natural: Avoid undocumented Nested Programs   |
+| 6000516   | Natural: Avoid Nested Programs with a low comment/code ratio   |
+| 6000522   | Natural: Avoid undocumented Batch Programs   |
+| 6000524   | Natural: Avoid Batch Programs with a low comment/code ratio   |
+
+|    | 61018: Efficiency - Memory, Network and Disk Space Management   |
+| ------------- | ----------------- | 
+| 6000540   | Natural: Avoid Programs using WHERE statement in Read operation   |
+| 6000542   | Natural: Avoid Nested Programs using WHERE statement in Read operation   |
+| 6000544   | Natural: Avoid Batch Programs using WHERE statement in Read operation   |
+| 6000548   | Natural: Avoid using WITH LIMIT(xx) in Programs   |
+| 6000550   | Natural: Avoid using WITH LIMIT(xx) in Nested Programs   |
+| 6000552   | Natural: Avoid using WITH LIMIT(xx) in Batch Programs   |
+| 6000554   | Natural: Prefer Programs using Select operations on Natural view using a limit   |
+| 6000556   | Natural: Prefer Nested Programs using Select operations on Natural view using a limit   |
+| 6000558   | Natural: Prefer Batch Programs using Select operations on Natural view using a limit   |
+| 6000560   | Natural: Avoid Programs using plain UPDATE statement   |
+| 6000562   | Natural: Avoid Nested Programs using plain UPDATE statement   |
+| 6000564   | Natural: Avoid Batch Programs using plain UPDATE statement   |
+
+|    | 61014: Programming Practices - Error and Exception Handling   |
+| ------------- | ----------------- | 
+| 6000580   | Natural: Avoid Programs not declaring the ON ERROR clause   |
+| 6000584   | Natural: Avoid Batch Programs not declaring the ON ERROR clause   |
+| 6000586   | Natural: Avoid not processing the default handling in a Switch Statement in Programs   |
+| 6000588   | Natural: Avoid not processing the default handling in a Switch Statement in Nested Programs   |
+| 6000590   | Natural: Avoid not processing the default handling in a Switch Statement in Batch Programs   |
+| 6000592   | Natural: Avoid empty ON ERROR clauses in Programs   |
+| 6000596   | Natural: Avoid empty ON ERROR clauses in Batch Programs   |
+| 6000598   | Natural: Avoid Programs using STOP and TERMINATE   |
+| 6000600   | Natural: Avoid Nested Programs using STOP and TERMINATE   |
+| 6000602   | Natural: Avoid Batch Programs using STOP and TERMINATE   |
+
+|    | 61024: Programming Practices - Structuredness   |
+| ------------- | ----------------- | 
+| 6000720   | Natural: Avoid Programs in REPORTING mode   |
+| 6000722   | Natural: Avoid Nested Programs in REPORTING mode   |
+| 6000724   | Natural: Avoid Batch Programs in REPORTING mode   |
+| 6000726   | Natural: Avoid Programs using IGNORE statement   |
+| 6000728   | Natural: Avoid Nested Programs using IGNORE statement   |
+| 6000730   | Natural: Avoid Batch Programs using IGNORE statement   |
+| 6000732   | Natural: Avoid Programs using MOVE BY NAME   |
+| 6000734   | Natural: Avoid Nested Programs using MOVE BY NAME   |
+| 6000736   | Natural: Avoid Batch Programs using MOVE BY NAME   |
+| 6000738   | Natural: Avoid Programs using SORT   |
+| 6000740   | Natural: Avoid Nested Programs using SORT   |
+| 6000742   | Natural: Avoid Batch Programs using SORT   |
+
+|    | 61022: Volume - Number of Components   |
+| ------------- | ----------------- | 
+| 6000860   | Natural: Avoid Program with too many Subroutines   |
+| 6000862   | Natural: Avoid Nested Program with too many Subroutines   |
+| 6000864   | Natural: Avoid Batch Program with too many Subroutines   |
+| 6000866   | Natural: Avoid Parameter Data Areas with more than two level 1 structures   |
+| 6000868   | Natural: Avoid Parameter Data Areas with too many parameters   |
+
+|    | 61023: Volume - Number of LOC   |
+| ------------- | ----------------- | 
+| 6000880   | Natural: Avoid Programs with too many Lines of Code   |
+| 6000882   | Natural: Avoid Nested Programs with too many Lines of Code   |
+| 6000884   | Natural: Avoid Batch Programs with too many Lines of Code   |
+
+# 6. Known Limitations
+Nothing Specific
+
+## 6.1 Limitations
+No Known Limitations
+
+## 6.2 Possible Evolutions
+Please list below the next features expected in the next version of the Extension.
+
+|    |    |
+| ------------- | ----------------- | 
+| 6000100   | Natural: Avoid Natural View in Program directly referencing Adabas File   |
+| 6000102   | Natural: Avoid Programs using a MAP while access Adabas via a Natural View   |
+| 6000104   | Natural: Avoid Nested Programs using a MAP while access Adabas via a Natural View   |
+
+# 7. Components Present in the Package
+The following list indicates all the elements/components of the technical package.
+* NaturalMetaModel.xml: This file contains information that the Universal Analyzer uses when analyzing the source code of your language - this includes:
+  * Object definition (what objects will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+  * Link definition (what links will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+* NatrualLanguagePattern.xml: This file contains the information about how to actually analyze the language. To define how to analyze a language, you need to define the following elements in the file:
+  * Where the language starts/stops in a file; useful when several languages are mixed together in a file
+  * How comments are defined
+  * How strings are defined
+  * All the reserved keywords
+  * All types of objects and the patterns used to find these objects in the source code
+  * Embedded SQL (if it exists) start and end tags
+  * NaturalInformationTracking.xml: This file is used to reduce the number of incorrect links that may be detected when you run the CAST Universal Analyzer on your newly defined language. i.e. it allows you to refine the link search scope 
+
+# 8. Version of Documentation Used
+Version 2.1 of "Extension - Template description page" is used for this document.
