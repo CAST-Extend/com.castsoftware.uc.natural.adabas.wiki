@@ -114,7 +114,7 @@ Important to mention here is the Adabas files needed are to be provided using a 
 | Natural External Subroutines   | *.NSS   |
 | Natural DDM (Data Definition Module)   | *.NSD   | This is the logical file definition.
  See Software AG guide on how to Generate DDM from an SQL Table :http://documentation.softwareag.com/natural/nat426mf2/dbms/nsq-ddm.htm#nsq-ddm-sqlserv-gen   |
-| Adabas Files (Mainframe only)   | *.adabas   | In case of Adabas, the physical file definition resides on Adabas FDT, a logical definition i.e. DDM can be created and maintained through PREDICT (data dictionary). On Mainframe, Adabas files must be extracted using the following procedure: The unload of PREDICT data is done with these commands ://CMSYNIN DD *  SYSDIC   MENU   CHILD FILE ALL   FIN   /*   |
+| Adabas Files (Mainframe only)   | *.adabas   | In case of Adabas, the physical file definition resides on Adabas FDT, a logical definition i.e. DDM can be created and maintained through PREDICT (data dictionary). On Mainframe, Adabas files must be extracted using the following procedure: The unload of PREDICT data is done with these commands ://CMSYNIN DD *  SYSDIC  MENU  CHILD FILE ALL  FIN  /*   |
 
 ### Pre-processors for UAs/UIs
 In case of the presence of a pre-processor for the UA/UI, please provide details on how to use:
