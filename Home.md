@@ -37,17 +37,6 @@ The following table gives list of CAST AIP configuration where Extension has be
 ## 2.2 Other Technology Compatibility
 No additional information is available
  
-## 2.3 Recent Implementation
-
-|Date   | CAST Version |  Extension Version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| December 2006   |    | V1.0   | Dexia BIL    |
-| September 2008   | V6.x   | V2.0   | Dexia BIL    |
-| December 2008    | V6.x   | V2.0.3   | GEHIS (JMH - pilot), NESSPRO ESPANA  (Call 17668)   |
-| January 2010   | V6.3 Oracle only   | V2.0.6   | NTT DATA ITALIA SPA / VALUE TEAM, GEHIS (JMH, ATA - pilot), Ibermática / ONCE   |
-| June 2013   | V7.0.x, x >= 11, Oracle + CSS   | V2.1.0   | Capgemini, Servicio Público de Empleo Estatal (SEPE)   |
-| July 2013   | V7.0.x, x >= 11, Oracle + CSS   | V2.1.1   | Canal de Isabel II, Capgemini, ATOS for FNAC, Steria for SNCB (NBI, june 2014) 5 MLoC, 17,684 files   |
-| September 2016   | V7.3.x, 8.x   | V3.0   | Current version   |
 
 # 3. Prerequisites and Installation
 
