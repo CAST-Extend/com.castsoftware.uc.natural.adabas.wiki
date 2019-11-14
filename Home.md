@@ -121,6 +121,10 @@ The ‘go.bat’ file contains some parameters that are listed below:
 | Source code type   | Type of source code to be processed   | Can be either ADABAS or NATURAL   |
 | Source code   origin    | Origin of source code; potential values can be MAINFRAME, WINDOWS or UNIX   | To describe   where the source code originates from   |
 
+### Note for version 3.0.3 on
+It is no more needed to run the preprocessor separately, since it is called by CAST-MS before any UA analysis.
+The existing preprocessor executable has been removed and replaced by a Powershell script that prepares the Natural/ADABAS sources for UA code scan.
+
 ### Analyzing source code of specific technology
 No additional information is available
 
