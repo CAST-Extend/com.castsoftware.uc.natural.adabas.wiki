@@ -28,11 +28,12 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## 2.1 CAST AIP Compatibility
 The following table gives list of CAST AIP configuration where Extension has been implemented:
 
-|CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| 7.3.x Where X>=7.3.6  | Yes   | Current version (V3.0)   |
-| 8.x   | Yes   | Current version (V3.0)   |
-| Quality Rules   | Yes   | Current version (V3.0)   |
+| CAST AIP Release | has previously worked  | in version of extension|
+|:-----------------------:|:------------------------------:|:-----------------------------:|
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 | 
+| 7.3.x to 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 |
+| 7.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | V2.1.1 |
+| 6.0.x to 6.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
