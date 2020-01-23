@@ -13,7 +13,7 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## 1.1 Version
 * Version: 3.0.3
 * Date: November 2019
-* Key notes: Current version
+* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser replaced with Powershell script.
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
