@@ -11,9 +11,9 @@ This extension analyzes Natural-Adabas technology. The Extension should be use
 This extension should be able to analyze a Natural - Adabas application, and provide a framework to deliver maintainability and quality indexes.
 
 ## 1.1 Version
-* Version: 3.0.3
-* Date: November 2019
-* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser replaced with Powershell script.
+* Version: 3.0.4
+* Date: April 2020
+* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser replaced with Powershell script, with more parsing capabilities.
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
@@ -30,7 +30,7 @@ The following table gives list of CAST AIP configuration where Extension has be
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.4 | 
 | 7.3.x to 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 |
 | 7.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | V2.1.1 |
 | 6.0.x to 6.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
@@ -104,6 +104,7 @@ Important to mention here is the Adabas files needed are to be provided using a 
  See Software AG guide on how to Generate DDM from an SQL Table :http://documentation.softwareag.com/natural/nat426mf2/dbms/nsq-ddm.htm#nsq-ddm-sqlserv-gen   |
 | Adabas Files (Mainframe only)   | *.adabas   | In case of Adabas, the physical file definition resides on Adabas FDT, a logical definition i.e. DDM can be created and maintained through PREDICT (data dictionary). On Mainframe, Adabas files must be extracted using the following procedure: The unload of PREDICT data is done with these commands ://CMSYNIN DD *  SYSDIC  MENU  CHILD FILE ALL  FIN  /*   |
 
+
 ### Pre-processors for UAs/UIs
 In case of the presence of a pre-processor for the UA/UI, please provide details on how to use:
 * Go To  Preprocessor folder
@@ -139,7 +140,6 @@ Once the analysis/snapshot generation has completed. The following objects, li
 Once the analysis/snapshot generation has completed, you can view the results in the normal manner. After analysis, you should get the list of all object types in module section. The following objects will be displayed in CAST Enlighten.
 
 * AdabasFile
-* AdabasFileNumber
 * AdabasView
 * DataSection
 * NaturalAliasView
