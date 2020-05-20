@@ -294,7 +294,10 @@ Information currently Unavailable
 Nothing Specific
 
 ## 6.1 Limitations
-No Known Limitations
+
+## 6.1.1 Integration with AIP Console
+
+Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now AIP Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet.
 
 ## 6.2 Possible Evolutions
 Please list below the next features expected in the next version of the Extension.
