@@ -11,9 +11,9 @@ This extension analyzes Natural-Adabas technology. The Extension should be use
 This extension should be able to analyze a Natural - Adabas application, and provide a framework to deliver maintainability and quality indexes.
 
 ## 1.1 Version
-* Version: 3.0.4
-* Date: April 2020
-* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser replaced with Powershell script, with more parsing capabilities.
+* Version: 3.0.5
+* Date: May 2021
+* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser, security issue corrected.
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
