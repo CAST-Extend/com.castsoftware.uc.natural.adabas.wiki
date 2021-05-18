@@ -36,8 +36,13 @@ The following table gives list of CAST AIP configuration where Extension has be
 | 6.0.x to 6.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
 
 ## 2.2 Other Technology Compatibility
-No additional information is available
- 
+### 2.2.1 CSS/Postgres Compatibility
+| RDBMS | RDBMS version| in version of extension|
+|:-----------------------:|:------------------------------:|:-----------------------------:|
+| CSS | 1 to 3 | 3.0.0 to 3.0.5 | 
+| CSS | 1 | 1.0 to 2.0.6 |
+| PostgreSQL | 9.2.x to 10+  | 3.0.0 to 3.0.5 |
+| PostgreSQL | 9.2.x  | 1.0 to 2.0.6 |
 
 # 3. Prerequisites and Installation
 
