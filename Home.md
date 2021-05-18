@@ -30,7 +30,7 @@ The following table gives list of CAST AIP configuration where Extension has be
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.4 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.5 | 
 | 7.3.x to 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 |
 | 7.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | V2.1.1 |
 | 6.0.x to 6.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
