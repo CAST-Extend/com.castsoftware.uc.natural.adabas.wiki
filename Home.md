@@ -11,9 +11,9 @@ This extension analyzes Natural-Adabas technology. The Extension should be use
 This extension should be able to analyze a Natural - Adabas application, and provide a framework to deliver maintainability and quality indexes.
 
 ## 1.1 Version
-* Version: 3.0.6
-* Date: May 2021
-* Key notes: Current version. CHANGES: Natural/ADABAS pre-parser, security issue corrected.
+* Version: 3.1.0
+* Date: June 2021
+* Key notes: Current version. CHANGES: Removed unwanted links.
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
@@ -39,9 +39,9 @@ The following table gives list of CAST AIP configuration where Extension has be
 ### 2.2.1 CSS/Postgres Compatibility
 | RDBMS | RDBMS version| has previously worked | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|:-----------------------------:|
-| CSS | 1 to 3 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.6 | 
+| CSS | 1 to 3 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 | 
 | CSS | 1 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
-| PostgreSQL | 9.2.x to 10+  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.6 |
+| PostgreSQL | 9.2.x to 10+  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 |
 | PostgreSQL | 9.2.x  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
 
 # 3. Prerequisites and Installation
