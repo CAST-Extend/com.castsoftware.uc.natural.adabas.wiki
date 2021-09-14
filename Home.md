@@ -11,9 +11,9 @@ This extension analyzes Natural-Adabas technology. The Extension should be use
 This extension should be able to analyze a Natural - Adabas application, and provide a framework to deliver maintainability and quality indexes.
 
 ## 1.1 Version
-* Version: 3.1.0
-* Date: June 2021
-* Key notes: Current version. CHANGES: Removed unwanted links.
+* Version: 3.2.0
+* Date: September 2021
+* Key notes: Current version. CHANGES: added ESQL parsing and complexity-related metrics
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
