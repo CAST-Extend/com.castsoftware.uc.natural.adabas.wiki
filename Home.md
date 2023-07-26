@@ -12,7 +12,7 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 
 ## 1.1 Version
 
-* Version: 3.2.2
+* Version: 3.2.1
 * Date: July2023
 * Key notes: Current version. CHANGES: updated NSH file extension to NSH_NATURAL
 
