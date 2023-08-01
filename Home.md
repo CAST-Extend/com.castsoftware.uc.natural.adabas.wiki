@@ -12,13 +12,17 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 
 ## 1.1 Version
 
+* Version: 4.0.0
+* Date: August2023
+* Key notes: Current version. CHANGES: removed pre-processing by external tool
+
 * Version: 3.2.1
 * Date: July2023
-* Key notes: Current version. CHANGES: updated NSH file extension to NSH_NATURAL
+* Key notes: CHANGES: updated NSH file extension to NSH_NATURAL
 
 * Version: 3.2.0
 * Date: September 2021
-* Key notes: Current version. CHANGES: added ESQL parsing and complexity-related metrics
+* Key notes: CHANGES: added ESQL parsing and complexity-related metrics
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
@@ -35,7 +39,7 @@ The following table gives list of CAST AIP configuration where Extension has be
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 4.0.0 | 
 | 7.3.x to 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.0.3 |
 | 7.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | V2.1.1 |
 | 6.0.x to 6.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
@@ -44,7 +48,7 @@ The following table gives list of CAST AIP configuration where Extension has be
 ### 2.2.1 CSS/Postgres Compatibility
 | RDBMS | RDBMS version| has previously worked | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|:-----------------------------:|
-| CSS | 1 to 3 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 | 
+| CSS | 1 to 3 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 4.0.0 | 
 | CSS | 1 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
 | PostgreSQL | 9.2.x to 10+  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 |
 | PostgreSQL | 9.2.x  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
@@ -56,6 +60,8 @@ The following table gives the complete list of technical prerequisites to be me
 * An installation of any compatible release of CAST AIP (see table above)
 
 ## 3.2. Installation Instructions
+* Use Console autoconfiguration features
+  * Console can detect Natural/ADABAS technology, automatically download the latest extension and automatically create the corresponding analysis unit
 * Download the extension from CAST Extension Downloader
   * The CAST Extension Downloader is provided along with the CAST Installation
 * Install with CAST Server Manager
