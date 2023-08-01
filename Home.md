@@ -1,4 +1,4 @@
-Welcome to the Natural-Adabas-Extension-Description-Page wiki!
+Welcome to the Natural-Adabas Extension wiki!
 
 >Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Natural Adabas Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis (for AI Admins that need to analyze applications which use BIRT Report Files).
 
@@ -13,11 +13,11 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## 1.1 Version
 
 * Version: 4.0.0
-  * Date: August2023
+  * Date: August 2023
   * Key notes: Current version. CHANGES: removed pre-processing by external tool
 
 * Version: 3.2.1
-  * Date: July2023
+  * Date: July 2023
   * Key notes: CHANGES: updated NSH file extension to NSH_NATURAL
 
 * Version: 3.2.0
