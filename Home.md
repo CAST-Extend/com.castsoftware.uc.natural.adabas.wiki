@@ -27,8 +27,8 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## 1.2 Use cases
 * Technology: Natural-Adabas
 * Techno type
-* KD: Yes
-* FP count: Yes
+* Knowledge Discovery: Yes
+* AFP count: Yes
 * Sizing: Yes
 * Quality: Yes
 
