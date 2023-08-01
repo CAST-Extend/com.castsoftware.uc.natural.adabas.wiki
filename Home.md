@@ -13,16 +13,16 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## 1.1 Version
 
 * Version: 4.0.0
-* Date: August2023
-* Key notes: Current version. CHANGES: removed pre-processing by external tool
+  * Date: August2023
+  * Key notes: Current version. CHANGES: removed pre-processing by external tool
 
 * Version: 3.2.1
-* Date: July2023
-* Key notes: CHANGES: updated NSH file extension to NSH_NATURAL
+  * Date: July2023
+  * Key notes: CHANGES: updated NSH file extension to NSH_NATURAL
 
 * Version: 3.2.0
-* Date: September 2021
-* Key notes: CHANGES: added ESQL parsing and complexity-related metrics
+  * Date: September 2021
+  * Key notes: CHANGES: added ESQL parsing and complexity-related metrics
 
 ## 1.2 Use cases
 * Technology: Natural-Adabas
