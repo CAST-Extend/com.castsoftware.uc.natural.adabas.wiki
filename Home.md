@@ -24,13 +24,18 @@ This extension should be able to analyze a Natural - Adabas application, and pr
   * Date: September 2021
   * Key notes: CHANGES: added ESQL parsing and complexity-related metrics
 
+<a name="usecases"></a>
 ## 1.2 Use cases
-* Technology: Natural-Adabas
-* Techno type
-* Knowledge Discovery: Yes
-* AFP count: Yes
-* Sizing: Yes
-* Quality: Yes
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Knowledge Discovery with CAST Imaging is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
 # 2. Compatibility
 
@@ -48,7 +53,7 @@ The following table gives list of CAST AIP configuration where Extension has be
 ### 2.2.1 CSS/Postgres Compatibility
 | RDBMS | RDBMS version| has previously worked | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|:-----------------------------:|
-| CSS | 1 to 3 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 4.0.0 | 
+| CSS | 1 to 4 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 4.0.0 | 
 | CSS | 1 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
 | PostgreSQL | 9.2.x to 10+  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 |
 | PostgreSQL | 9.2.x  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
@@ -152,27 +157,32 @@ No additional information is available
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
 
 ## 5.1 Outputs
-Once the analysis/snapshot generation has completed, you can view the results in the normal manner. After analysis, you should get the list of all object types in module section. The following objects will be displayed in CAST Enlighten.
+Once the analysis/snapshot generation has completed, you can view the results in the normal manner. After analysis, you should get the list of all object types in module section. The following objects will be displayed in CAST Enlighten and CAST Imaging:
 
-* AdabasFile
-* AdabasView
-* DataSection
-* NaturalAliasView
-* NaturalAliasViewDA
-* NaturalBatchProgram
-* NaturalCopyBook
-* NaturalExternalSubroutine
-* NaturalGlobalDataArea
-* NaturalHelperSubroutine
-* NaturalLocalDataArea
-* NaturalMap
-* NaturalParameterDataArea
-* NaturalProgram
-* NaturalProject
-* NaturalSubProgram
-* NaturalSubroutine
-* NaturalView
- 
+<a name="objects"></a>
+### List of custom objects
+
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 1100019 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas File     |
+| 1100018 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas View     |
+| 1100024 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas ConceptualFile     |
+| 1100025 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural DDM    |
+| 1100006 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural CopyBook   |
+| 1100007 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural External Subroutine   |
+| 1100008 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Helper Subroutine   |
+| 1100012 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Map   |
+| 1100009 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Global DataArea   |
+| 1100010 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Local DataArea   |
+| 1100011 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Parameter DataArea   |
+| 1100021 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Batch Program    |
+| 1100004 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Program   |
+| 1100005 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural SubProgram   |
+| 1100016 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Subroutine   |
+| 1100017 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural View   |
+| 1100022 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Error Routine   |
+
+
 This translates to the following in CAST Enlighten:
 
 ## 5.3 Links
