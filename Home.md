@@ -186,7 +186,8 @@ Once the analysis/snapshot generation has completed, you can view the results in
 This translates to the following in CAST Enlighten:
 
 ## 5.3 Links
-Information currently Unavailable
+
+![Visio diagram (caution : old release of the metamodel)](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/Natural%20-%20Adabas%20Visio%20diagram%20v1.3.png)
 
 ## 5.4 Quality Rules
 
