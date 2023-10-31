@@ -164,23 +164,23 @@ Once the analysis/snapshot generation has completed, you can view the results in
 
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 1100019 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas File     |
-| 1100018 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas View     |
-| 1100024 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Adabas ConceptualFile     |
-| 1100025 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural DDM    |
-| 1100006 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural CopyBook   |
-| 1100007 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural External Subroutine   |
-| 1100008 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Helper Subroutine   |
-| 1100012 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Map   |
-| 1100009 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Global DataArea   |
-| 1100010 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Local DataArea   |
-| 1100011 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Parameter DataArea   |
-| 1100021 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Batch Program    |
-| 1100004 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Program   |
-| 1100005 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural SubProgram   |
-| 1100016 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Subroutine   |
-| 1100017 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural View   |
-| 1100022 |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Natural Error Routine   |
+| 1100019 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/AdabasFile.ico" alt="Program" width="32" height="32">   | Adabas File     |
+| 1100018 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/AdabasView.ICO" alt="Program" width="32" height="32">   | Adabas View     |
+| 1100024 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/AdabasConceptualFile.ICO" alt="Program" width="32" height="32">   | Adabas ConceptualFile     |
+| 1100025 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalDDM.ICO" alt="Program" width="32" height="32">   | Natural DDM    |
+| 1100006 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalCopyBook.ICO" alt="Program" width="32" height="32">   | Natural CopyBook   |
+| 1100007 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalExternalSubroutine.ICO" alt="Program" width="32" height="32">   | Natural External Subroutine   |
+| 1100008 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalHelperSubroutine.ICO" alt="Program" width="32" height="32">   | Natural Helper Subroutine   |
+| 1100012 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalMap.ICO" alt="Program" width="32" height="32">   | Natural Map   |
+| 1100009 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalGlobalDataArea.ICO" alt="Program" width="32" height="32">   | Natural Global DataArea   |
+| 1100010 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalLocalDataArea.ICO" alt="Program" width="32" height="32">   | Natural Local DataArea   |
+| 1100011 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalParameterDataArea.ICO" alt="Program" width="32" height="32">   | Natural Parameter DataArea   |
+| 1100021 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalBatchProgram.ICO" alt="Program" width="32" height="32">   | Natural Batch Program    |
+| 1100004 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalProgram.ICO" alt="Program" width="32" height="32">   | Natural Program   |
+| 1100005 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalSubProgram.ICO" alt="Program" width="32" height="32">   | Natural SubProgram   |
+| 1100016 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalSubroutine.ICO" alt="Program" width="32" height="32">   | Natural Subroutine   |
+| 1100017 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalView.ICO" alt="Program" width="32" height="32">   | Natural View   |
+| 1100022 |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.natural.adabas/master/NaturalErrorRoutine.ICO" alt="Program" width="32" height="32">   | Natural Error Routine   |
 
 
 This translates to the following in CAST Enlighten:
