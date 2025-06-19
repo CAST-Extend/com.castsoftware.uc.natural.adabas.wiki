@@ -1,6 +1,6 @@
 Welcome to the Natural-Adabas Extension wiki!
 
->Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Natural Adabas Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis (for AI Admins that need to analyze applications which use BIRT Report Files).
+>Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Natural Adabas Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
 ***
 
@@ -24,7 +24,7 @@ This extension should be able to analyze a Natural - Adabas application, and pr
   * Date: September 2021
   * Key notes: CHANGES: added ESQL parsing and complexity-related metrics
 
-## Version 3.2.1 Release Notes
+## Version 4.0.1 Release Notes
 * Fixed assessment model issue.
 
 <a name="usecases"></a>
