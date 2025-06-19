@@ -24,6 +24,9 @@ This extension should be able to analyze a Natural - Adabas application, and pr
   * Date: September 2021
   * Key notes: CHANGES: added ESQL parsing and complexity-related metrics
 
+## Version 3.2.1 Release Notes
+* Fixed assessment model issue.
+
 <a name="usecases"></a>
 ## 1.2 Use cases
 
