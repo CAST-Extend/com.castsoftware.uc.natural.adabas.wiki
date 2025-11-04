@@ -27,7 +27,7 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## Version 4.0.1 Release Notes
 * Fixed assessment model issue.
 
-## Version 4.0.3 Release Notes
+## Version 4.0.2 Release Notes
 * Fixed preprocessor issue.
 
 <a name="usecases"></a>
