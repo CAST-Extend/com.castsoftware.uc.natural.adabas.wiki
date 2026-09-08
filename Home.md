@@ -34,6 +34,9 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 ## Version 4.0.2 Release Notes
 * Fixed preprocessor issue.
 
+## Version 4.0.4 Release Notes
+* add discoverer.
+
 <a name="usecases"></a>
 ## 1.2 Use cases
 
