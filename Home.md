@@ -14,7 +14,7 @@ This extension should be able to analyze a Natural - Adabas application, and pr
 
 * Version: 4.0.4
   * Date: September 2026
-  * Key notes: added discoverer
+  * Key notes: add linux compatibility
 
 * Version: 4.0.3
   * Date: December 2024
